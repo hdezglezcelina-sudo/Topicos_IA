@@ -1,0 +1,6 @@
+path: /content/dataset/Practica7_Dataset
+train: images/train
+val: images/val
+
+nc: 1
+names: ['libreta']

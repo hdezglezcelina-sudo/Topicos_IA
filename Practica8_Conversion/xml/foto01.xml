@@ -1,0 +1,26 @@
+<annotation>
+	<folder>train</folder>
+	<filename>WhatsApp Image 2026-10-08 at 9.20.29 AM.jpeg</filename>
+	<path>C:\Users\Celina\Downloads\topicos_IA\Practica7_Dataset\images\train\WhatsApp Image 2026-10-08 at 9.20.29 AM.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1200</width>
+		<height>1600</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>libreta</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1</xmin>
+			<ymin>430</ymin>
+			<xmax>897</xmax>
+			<ymax>1297</ymax>
+		</bndbox>
+	</object>
+</annotation>
